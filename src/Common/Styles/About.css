@@ -1,0 +1,148 @@
+.about-rwa-section {
+  width: 100%;
+  padding: 50px 15px;
+  background: #ffffff;
+  font-family: "DM Sans", sans-serif;
+}
+
+.about-rwa-wrapper {
+  max-width: 1280px;
+  margin: auto;
+  display: flex;
+  background: linear-gradient(135deg, #f6f9ff, #eef2ff);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.08);
+}
+
+/* LEFT PANEL */
+.about-rwa-content {
+  flex: 1;
+  /* background: #ffffff; */
+  padding: 50px 48px;
+}
+
+.about-badge {
+  display: inline-block;
+  background: linear-gradient(90deg, #2460f5, #3b1dda);
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: 8px;
+  margin-bottom: 18px;
+}
+
+.about-rwa-content h2 {
+  font-size: 38px;
+  font-weight: 600;
+  line-height: 140%;
+  color: #000000;
+  margin-bottom: 20px;
+}
+
+.about-rwa-content h2 span {
+  color: #2460f5;
+}
+
+.about-rwa-content p {
+  font-size: 16px;
+  line-height: 160%;
+  color: #414141;
+  margin-bottom: 16px;
+}
+
+/* HIGHLIGHT BOX */
+.about-highlight {
+  margin-top: 22px;
+  padding: 16px 20px;
+  background: #f3f6ff;
+  border-left: 4px solid #3334e3;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 500;
+  color: #151515;
+}
+
+/* RIGHT IMAGE */
+.about-rwa-image {
+  flex: 1;
+  position: relative;
+  background: radial-gradient(
+    circle at top right,
+    rgba(36, 96, 245, 0.25),
+    transparent 70%
+  );
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.about-rwa-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 991px) {
+    .about-rwa-section {
+  padding: 50px 10px;
+    }
+  .about-rwa-wrapper {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .about-rwa-image img {
+    height: auto;
+  }
+
+  .about-rwa-content {
+    padding: 40px 30px;
+    text-align: left;
+  }
+
+  /* .about-highlight {
+    border-left: none;
+    border-top: 3px solid #3334e3;
+  } */
+}
+
+@media (max-width: 576px) {
+  .about-rwa-content h2 {
+    font-size: 26px;
+  }
+
+  .about-rwa-content p {
+    font-size: 14px;
+  }
+
+  .about-rwa-content {
+    padding: 32px 10px;
+  }
+}
+/* ================= SCROLL ANIMATION ================= */
+.scroll-animate {
+  opacity: 0;
+  transition: all 0.9s ease;
+}
+
+.scroll-animate.active {
+  opacity: 1;
+}
+
+.scroll-left {
+  transform: translateX(-40px);
+}
+
+.scroll-right {
+  transform: translateX(40px);
+}
+
+.scroll-left.active,
+.scroll-right.active {
+  transform: translateX(0);
+}
