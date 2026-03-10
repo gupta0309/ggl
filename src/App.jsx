@@ -35,27 +35,12 @@ import Signup from "./Login/Signup.jsx";
 
 // import Header from "./componentPage/Directives/Header.jsx";
 import Homepage from "./Pages/Homepage.jsx";
-import Footer from "./componentPage/Directives/Footer.jsx";
+// import Footer from "./componentPage/Directives/Footer.jsx";
 
 function App() {
   return (
     <BrowserRouter>
-      <Routes>
-
-        {/* Landing Page */}
-        <Route path="/" element={
-            <>
-          
-              <Homepage />
-              
-            </>
-            
-          }
-        />
-           {/* Auth Routes */}
-        <Route path="/signin" element={<Login />} />
-        <Route path="/signup" element={<Signup />} />
-      </Routes>
+      
 
       {/* Existing Project Routes */}
       <AdminRoutes />

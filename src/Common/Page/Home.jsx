@@ -68,6 +68,8 @@ import S5Portfolio from "../../componentPage/HomeComponent/S5Portfolio.jsx";
 import S6HowMoney from "../../componentPage/HomeComponent/S6HowMoney.jsx";
 import S7RegulationSection from "../../componentPage/HomeComponent/S7RegulationSection.jsx";
 import S1Secondsection from "../../componentPage/HomeComponent/S1Secondsection.jsx";
+import Header from "../Directives/Header.jsx"
+import Footer from "../Directives/Footer.jsx"
 import Login from "../../Login/Login.jsx"
 // Directive Components
 
@@ -92,6 +94,7 @@ function HomePage() {
 
   return (
     <>
+    <Header/>
       <section id="home">
         <S1Hero />
       </section>
@@ -123,10 +126,11 @@ function HomePage() {
          <section id="regulation-section">
         <S7RegulationSection />
       </section>
-
+<Footer/>
       {/* <Login/> */}
     </>
   );
 }
 
 export default HomePage;
+
