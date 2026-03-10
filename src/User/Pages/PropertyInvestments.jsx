@@ -13,7 +13,8 @@ import { getTokenizedProperties } from "../Data/tokenizedProperties";
 
 const TABS = [
   { key: "readymade", label: "Readymade Project", des: "Fixed rental income", icon: <AiOutlineHome /> },
-  { key: "tokenized", label: "Tokenized Project", des: "Blockchain ownership", icon: <BiDollarCircle /> },
+  // { key: "tokenized", label: "Tokenized Project", des: "Blockchain ownership", icon: <BiDollarCircle /> },
+  { key: "tokenized", label: "OneTimeBuy Project", des: "Blockchain ownership", icon: <BiDollarCircle /> },
   { key: "construction", label: "Under Construction", des: "Secured income during build", icon: <PiFlaskBold /> },
 ];
 

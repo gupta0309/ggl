@@ -6,6 +6,8 @@ import AdminLoader from '../Admin/Components/AdminLoader';
 import DailyRoiIncome from '../Admin/Pages/IncomeManagement/DailyRoiIncome';
 import LevelIncomeRewards from '../Admin/Pages/IncomeManagement/LevelIncomeRewards';
 import UserPropertyPlansReport from '../Admin/Pages/PropertyReport/UserPropertyPlansReport';
+//add akshay
+import ContactPropertyReportQuery from '../Admin/Pages/PropertyReport/ContactPropertyReportQuery'
 import EditProperty from '../Admin/Pages/PropertyManagement/Properties/EditProperty';
  
 
@@ -44,6 +46,7 @@ const KycReport = lazy(() => import('../Admin/Pages/KYC/KycReport'));
 // const SetLevelIncome = lazy(() => import('../Admin/Pages/Settings/SetLevelIncome'));
 const SessionLog = lazy(() => import('../Admin/Pages/SessionLog'));
 const Logout = lazy(() => import('../Admin/Pages/Logout'));
+
 
 // ✅ Private Route Component
 const PrivateRoute = () => {
@@ -122,6 +125,7 @@ const AdminRoutes = () => {
               </Suspense>
             }
           />
+          
             <Route
               path="trade-management"
               element={
@@ -184,6 +188,14 @@ const AdminRoutes = () => {
             element={
               <Suspense fallback={<AdminLoader />}>
                 <UserPropertyPlansReport />
+              </Suspense>
+            }
+          />
+          <Route
+            path="property-Report/contact-form"
+            element={
+              <Suspense fallback={<AdminLoader />}>
+                <ContactPropertyReportQuery />
               </Suspense>
             }
           />

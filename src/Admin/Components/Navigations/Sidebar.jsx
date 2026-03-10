@@ -18,9 +18,12 @@ import {
   FaUsers,
   FaList,
   FaChevronDown,
+  FaUserTie
 } from "react-icons/fa";
 import { IoMdSettings } from "react-icons/io";
 
+
+const role = localStorage.getItem("role");
 // MAIN NAVIGATION ITEMS
 
 const navItems = [
@@ -67,6 +70,30 @@ const navItems = [
   {
     icon: <FaChartPie />,
     name: "Property Management",
+    subItems: [
+      {
+        name: "Add Property Plan",
+        path: "/admin/property-management/add-property-plan",
+        pro: false,
+      },
+      {
+        name: "Report",
+        path: "/admin/property-Report/user-property-plans-report",
+        pro: false,
+      },
+      {
+        name: "Contact Report",
+        path: "/admin/property-Report/contact-form",
+        pro: false,
+      },
+      // { name: "Bonanza Plan", path: "/admin/investment-management/bonanza-plan", pro: false },
+      // { name: "Level Plan", path: "/admin/property-management/level-plan", pro: false },
+      // { name: "Report", path: "/admin/investment-management/report", pro: false },
+    ],
+  },
+  {
+    icon: <FaChartPie />,
+    name: "Sales Executive",
     subItems: [
       {
         name: "Add Property Plan",
@@ -206,6 +233,23 @@ const navItems = [
   //   path: "/admin/logout",
   // },
 ];
+let filteredNavItems = navItems;
+
+if (role === "property_manager") {
+  filteredNavItems = navItems.filter(
+    (item) =>
+      item.name === "Dashboard" ||
+      item.name === "Property Management" 
+      
+  );
+}
+if (role === "sales_executive") {
+  filteredNavItems = navItems.filter(
+    (item) =>
+      item.name === "Dashboard" ||
+      item.name === "Sales Executive" 
+  );
+}
 
 const Sidebar = () => {
   const { isExpanded, isMobileOpen, isHovered, setIsHovered } = useSidebar();
@@ -250,7 +294,7 @@ const Sidebar = () => {
 
   const renderMenuItems = () => (
     <ul className="flex flex-col gap-2">
-      {navItems.map((nav, index) => (
+      {filteredNavItems.map((nav, index) => (
         <li key={nav.name}>
           {nav.subItems ? (
             <button

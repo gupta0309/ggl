@@ -8,7 +8,7 @@ import { ToastContainer, toast } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
 
 const Login = () => {
-  const [form, setForm] = useState({ email: "", password: "", otp: "" });
+  const [form, setForm] = useState({ email: "", password: "", otp: "" , role: ""});
   const [errors, setErrors] = useState({});
   const [animate, setAnimate] = useState(false);
   const [otpRequested, setOtpRequested] = useState(false);
@@ -32,6 +32,9 @@ const Login = () => {
     else if (!/(?=.*[a-z])(?=.*[A-Z])(?=.*\d)/.test(form.password))
       newErrors.password =
         "Password must include uppercase, lowercase, and a number";
+// add akshay
+
+        if (!form.role) newErrors.role = "Role is required";
 
     if (otpRequested && !form.otp) newErrors.otp = "OTP is required";
     else if (otpRequested && !/^\d{6}$/.test(form.otp))
@@ -111,7 +114,7 @@ const Login = () => {
       return;
     }
     setErrors({});
-    requestOtp({ email: form.email, purpose: "login" });
+    requestOtp({ email: form.email,role: form.role, purpose: "login" });
   };
 
   const handleSubmit = (e) => {
@@ -196,6 +199,30 @@ const Login = () => {
           {errors.password && (
             <p className="text-red-600 text-sm mb-3">{errors.password}</p>
           )}
+
+          {/* add akshay */}
+          <label className="block text-[#103944] font-semibold mb-1 text-[16px]">
+  Select Role
+</label>
+<select
+  value={form.role}
+  onChange={(e) => setForm({ ...form, role: e.target.value })}
+  className={`w-full p-2 mb-1 border rounded outline-none transition duration-300 focus:ring-2 ${
+    errors.role
+      ? "border-red-600 focus:ring-red-400"
+      : "border-[#103944] focus:border-[#0e9d52] focus:ring-[#0e9d52]/30"
+  }`}
+  disabled={isLoggingIn || isRequestingOtp || otpRequested}
+>
+  <option value="">Select Role</option>
+  <option value="admin">Admin</option>
+  <option value="property_manager">Property Manager</option>
+  <option value="sales_executive">Sales Executive</option>
+</select>
+{errors.role && (
+  <p className="text-red-600 text-sm mb-3">{errors.role}</p>
+)}
+
 
           {otpRequested && (
             <>

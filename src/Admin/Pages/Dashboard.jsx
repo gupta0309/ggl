@@ -72,16 +72,20 @@ const Dashboard = () => {
     staleTime: 5 * 60 * 1000,
   });
 
+  //role define
+  const role = localStorage.getItem("role");
   // Stats for StatCard
+ 
+  const stats = useMemo(() => {
 
-  const stats = useMemo(
-    () => [
+  const allStats = [
       {
         title: "Total User",
         value: dashboardData.totalUsers ?? 0,
         icon: FaUsers,
         gradient: "linear-gradient(135deg,#6190e8,#a7bfe8)",
         link: "/admin/user-management",
+         roles: ["admin"],
       },
       {
         title: "Inactive Users",
@@ -89,6 +93,7 @@ const Dashboard = () => {
         icon: FaUserCheck,
         gradient: "linear-gradient(135deg,#43cea2,#185a9d)",
         link: "/admin/user-management ",
+         roles: ["admin"],
       },
       {
         title: "Total Direct Admin ",
@@ -96,6 +101,7 @@ const Dashboard = () => {
         icon: FaUserCheck,
         gradient: "linear-gradient(135deg,#43cea2,#185a9d)",
         link: "/admin/user-management ",
+         roles: ["admin"],
       },
       {
         title: "Total Indirect Admin ",
@@ -103,6 +109,7 @@ const Dashboard = () => {
         icon: FaUserClock,
         gradient: "linear-gradient(135deg,#af67e9,#f68d7f)",
         link: "/admin/user-management ",
+         roles: ["admin"],
       },
       {
         title: "Plan Stake",
@@ -112,6 +119,7 @@ const Dashboard = () => {
         icon: FaChartLine,
         gradient: "linear-gradient(135deg,#fc5c7d,#6a82fb)",
         link: "/admin/Investment-Report/user-stake-plans-report",
+         roles: ["admin"],
       },
       {
         title: "User Investment",
@@ -119,6 +127,7 @@ const Dashboard = () => {
         icon: FaUserClock,
         gradient: "linear-gradient(135deg,#af67e9,#f68d7f)",
         link: "/admin/Investment-Report/user-stake-plans-report",
+         roles: ["admin"],
       },
       {
         title: "Total Deposit Amount",
@@ -128,6 +137,7 @@ const Dashboard = () => {
         icon: FaDollarSign,
         gradient: "linear-gradient(135deg,#f7971e,#ffd200)",
         link: "/admin/user-deposit/deposit-report",
+         roles: ["admin"],
       },
       {
         title: "Total User Balance",
@@ -137,6 +147,7 @@ const Dashboard = () => {
         icon: FaHandHoldingUsd,
         gradient: "linear-gradient(135deg,#dd5e89,#f7bb97)",
         link: "/admin/user-management",
+         roles: ["admin"],
       },
       {
         title: "Total DepositWallet Balance",
@@ -146,6 +157,7 @@ const Dashboard = () => {
         icon: FaHandHoldingUsd,
         gradient: "linear-gradient(135deg,#dd5e89,#f7bb97)",
         link: "/admin/user-management?wallet=deposit",
+         roles: ["admin"],
       },
       {
         title: "Total MyWallet Balance",
@@ -156,6 +168,7 @@ const Dashboard = () => {
         icon: FaHandHoldingUsd,
         gradient: "linear-gradient(135deg,#dd5e89,#f7bb97)",
         link: "/admin/user-management?wallet=mywallet",
+         roles: ["admin"],
       },
       {
         title: "Total PrincipalWallet Balance",
@@ -165,6 +178,7 @@ const Dashboard = () => {
         icon: FaHandHoldingUsd,
         gradient: "linear-gradient(135deg,#dd5e89,#f7bb97)",
         link: "/admin/user-management?wallet=principal",
+         roles: ["admin"],
       },
       {
         title: "Total ReferralWallet Balance",
@@ -174,6 +188,7 @@ const Dashboard = () => {
         icon: FaHandHoldingUsd,
         gradient: "linear-gradient(135deg,#dd5e89,#f7bb97)",
         link: "/admin/user-management?wallet=principal",
+         roles: ["admin"],
       },
       {
         title: "Total URWAWallet Balance",
@@ -183,6 +198,7 @@ const Dashboard = () => {
         icon: FaHandHoldingUsd,
         gradient: "linear-gradient(135deg,#dd5e89,#f7bb97)",
         link: "/admin/user-management?wallet=urwa",
+         roles: ["admin"],
       },
       {
         title: "Total ROI Distribute",
@@ -192,6 +208,7 @@ const Dashboard = () => {
         icon: FaDollarSign,
         gradient: "linear-gradient(135deg,#21d397,#7d5fff)",
         link: "/admin/income-management/daily-roi-income",
+         roles: ["admin"],
       },
       {
         title: "Total Level Income Distribute",
@@ -201,6 +218,7 @@ const Dashboard = () => {
         icon: FaDollarSign,
         gradient: "linear-gradient(135deg,#21d397,#7d5fff)",
         link: "/admin/income-management/level-income-rewards",
+         roles: ["admin"],
       },
       {
         title: "Total Referral Reward Distributed",
@@ -210,6 +228,7 @@ const Dashboard = () => {
         icon: FaDollarSign,
         gradient: "linear-gradient(135deg,#21d397,#7d5fff)",
         link: "/admin/income-management/referrel-income",
+         roles: ["admin"],
       },
       {
         title: "Withdraw Done",
@@ -217,6 +236,7 @@ const Dashboard = () => {
         icon: FaHourglassHalf,
         gradient: "linear-gradient(135deg,#f7971e,#ffd200)",
         link: "/admin/payout-management/withdrawals",
+         roles: ["admin"],
       },
       {
         title: "Withdraw Pending",
@@ -224,6 +244,7 @@ const Dashboard = () => {
         icon: FaHourglassHalf,
         gradient: "linear-gradient(135deg,#f7971e,#ffd200)",
         link: "/admin/payout-management/withdrawals",
+         roles: ["admin"],
       },
       {
         title: "Total Swaped Amount",
@@ -233,6 +254,7 @@ const Dashboard = () => {
         icon: FaDollarSign,
         gradient: "linear-gradient(135deg,#f7971e,#ffd200)",
         link: "/admin/payout-management/withdrawals",
+         roles: ["admin"],
       },
       {
         title: "Total Swap Charge",
@@ -242,6 +264,7 @@ const Dashboard = () => {
         icon: FaDollarSign,
         gradient: "linear-gradient(135deg,#f7971e,#ffd200)",
         link: "/admin/payout-management/withdrawals",
+         roles: ["admin"],
       },
       {
         title: "Total Transaction Charge",
@@ -251,13 +274,18 @@ const Dashboard = () => {
         icon: FaDollarSign,
         gradient: "linear-gradient(135deg,#21d397,#7d5fff)",
         link: "/admin/income-management?type=transaction-charge",
+         roles: ["admin"],
       },
-    ],
-    [dashboardData]
+  ];
+
+  return allStats.filter(stat =>
+    stat.roles.includes(role)
   );
 
-  console.log("Dashboard Data:", dashboardData); // Debug log
+}, [dashboardData, role]);
 
+
+  console.log("Dashboard Data:", dashboardData); // Debug log
 
   // Latest Transactions Pagination
   const transactions = dashboardData.latestTransactions || [];
@@ -266,6 +294,7 @@ const Dashboard = () => {
   const transactionStartIndex = (currentTransactionPage - 1) * rowsPerPage;
   const currentTransactions = transactions.slice(transactionStartIndex, transactionStartIndex + rowsPerPage);
 
+  
   const handleTransactionPrevious = () => {
     if (currentTransactionPage > 1) setCurrentTransactionPage((prev) => prev - 1);
   };

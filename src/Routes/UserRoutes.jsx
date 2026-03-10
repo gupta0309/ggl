@@ -6,8 +6,10 @@ import { jwtDecode } from 'jwt-decode'; // Named import
 import UserLayout from '../User/Layout/UserLayout';
 import UserLoader from '../User/Components/Comman/UserLoader';
 import AuthLayout from '../User/Layout/AuthLayout';
-import LoginPage from '../User/Auth/LoginPage';
-import SignUpPage from '../User/Auth/SignUpPage';
+// import LoginPage from '../User/Auth/LoginPage';
+import LoginPage from '../Login/Login';
+// import SignUpPage from '../User/Auth/SignUpPage';
+import SignUpPage from '../Login/Signup';
 import VerifyUser from '../User/Auth/VerifyUser';
 import ForgotPasswordPage from '../User/Auth/ForgotPasswordPage';
 import TeamDownline from '../User/Pages/TeamDownline';
@@ -26,7 +28,7 @@ import TokenizedAgreement from '../User/Pages/InvestmentDetailsPages/AgreementPa
 
 // import ReadymadeDetails from '../User/Pages/InvestmentDetailsPages/ReadymadeDetails';
 
-
+  
 // Lazy-loaded pages
 const Dashboard = lazy(() => import('../User/Pages/Dashboard'));
 const MyProfile = lazy(() => import('../User/Pages/MyProfile'));

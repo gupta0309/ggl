@@ -31,7 +31,7 @@ const AboutUrbanRWA = () => {
       <div className="about-rwa-wrapper">
 
         <div className="about-rwa-content scroll-animate scroll-left">
-          <span className="about-badge">About Urban RWA</span>
+          <span className="about-badge">About GGL UNITRA</span>
 
           <h2>
             Redefining Ownership with
@@ -39,12 +39,12 @@ const AboutUrbanRWA = () => {
           </h2>
 
           <p>
-            Urban RWA is a next-generation Web3 platform focused on bridging
+            GGL UNITRA is a next-generation Web3 platform focused on bridging
             real-world assets with blockchain technology.
           </p>
 
           <p>
-            By leveraging blockchain, smart contracts, and Web3 tools, Urban RWA
+            By leveraging blockchain, smart contracts, and Web3 tools, GGL UNITRA
             enables fractional ownership and improved liquidity.
           </p>
 

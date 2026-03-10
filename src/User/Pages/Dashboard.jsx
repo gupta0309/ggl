@@ -914,7 +914,7 @@ const Dashboard = () => {
           <div className="flex items-center justify-center mx-auto mb-3">
             <img src={logoicon} className="w-10" alt="Token Logo" />
           </div>
-          <p className="text-lg font-bold mb-1">Urban RWA Token Price</p>
+          <p className="text-lg font-bold mb-1">GGL UNITRA Token Price</p>
           <p className="text-dark-300 text-sm">
             1 URWA = USD {dashboardData.tokenOverview?.price || "0"}
           </p>
@@ -938,10 +938,10 @@ const Dashboard = () => {
             </h3>
           </div>
           <h4 className="text-xl   font-bold mb-4">
-            Empowering Decentralized Income with Urban RWA
+            Empowering Decentralized Income with GGL UNITRA
           </h4>
           <p className="   text-sm leading-relaxed">
-            Urban RWA Project is a next-gen blockchain-based MLM (Multi-Level
+            GGL UNITRA Project is a next-gen blockchain-based MLM (Multi-Level
             Marketing) platform designed to empower individuals with a
             decentralized, secure, and transparent income model.
           </p>

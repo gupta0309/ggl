@@ -10,7 +10,7 @@ export default function Footer() {
     <footer className="footer">
 
       {/* Background Text */}
-      <div className="footer-bg-text">URBAN RWA</div>
+      <div className="footer-bg-text">GGL UNITRA</div>
 
       <div className="footer-inner">
 
@@ -66,7 +66,7 @@ export default function Footer() {
 
       {/* Bottom Bar */}
       <div className="footer-bottom border-top-gradient">
-        <span>©2026 URBAN RWA. All rights reserved</span>
+        <span>©2026 GGL UNITRA. All rights reserved</span>
         <div>
           <Link to="/privacy-policy">Privacy Policy</Link>
           <Link to="/terms-and-conditions">Terms of Use</Link>

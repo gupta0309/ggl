@@ -40,7 +40,7 @@ export default function TokenAgreementForm() {
             TOKENIZED PROPERTY INVESTMENT AGREEMENT
           </h1>
           <p className="opacity-80 text-sm">
-            URBAN RWA – Smart Property Investment Platform
+            GGL UNITRA – Smart Property Investment Platform
           </p>
         </div>
 
@@ -58,7 +58,7 @@ export default function TokenAgreementForm() {
 
             <div className="bg-gray-50 p-4 rounded-lg border mb-6">
               <p className="font-semibold">Company</p>
-              <p>URBAN RWA / URBANRWA</p>
+              <p>GGL UNITRA / URBANRWA</p>
               <p>White Cloud Solutions LLC</p>
               <p>N9 Richard Holbrook Street, 74A ISANI, Tbilisi, Georgia</p>
             </div>
@@ -267,7 +267,7 @@ export default function TokenAgreementForm() {
               {/* Company */}
               <div className="border rounded-lg p-4">
                 <p className="font-semibold mb-2">
-                  For URBAN RWA / White Cloud Solutions LLC
+                  For GGL UNITRA / White Cloud Solutions LLC
                 </p>
 
                 <label className="text-sm font-medium">Representative Name</label>

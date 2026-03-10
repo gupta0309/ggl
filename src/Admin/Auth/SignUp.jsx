@@ -8,6 +8,7 @@ import { useMutation } from "@tanstack/react-query";
 const SignUp = () => {
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
+  const [role, setRole] = useState("");
   const [errors, setErrors] = useState({});
   const [success, setSuccess] = useState("");
   const [animate, setAnimate] = useState(false);
@@ -60,13 +61,16 @@ const SignUp = () => {
       newErrors.password = "Password must include uppercase, lowercase, and a number";
     }
 
+    if (!role) {
+  newErrors.role = "Role is required";
+}
     if (Object.keys(newErrors).length > 0) {
       setErrors(newErrors);
       setSuccess("");
       return;
     }
 
-    sendOtp({ email, password });
+    sendOtp({ email, password , role});
   };
 
   return (
@@ -113,6 +117,24 @@ const SignUp = () => {
           />
           {errors.password && <p className="text-red-600 text-sm mb-2">{errors.password}</p>}
 
+{/* add akshay */}
+<label className="block text-[#103944] font-semibold mb-1 mt-2">
+  Select Role
+</label>
+<select
+  className="w-full p-2 mb-1 border border-[#103944] rounded outline-none"
+  value={role}
+  onChange={(e) => setRole(e.target.value)}
+  disabled={isSendingOtp}
+>
+  <option value="">Select Role</option>
+  <option value="admin">Admin</option>
+  <option value="property_manager">Property Manager</option>
+  <option value="sales_executive">Sales Executive</option>
+</select>
+{errors.role && <p className="text-red-600 text-sm mb-2">{errors.role}</p>}
+
+
           <div className="flex justify-center mt-4">
             <button
               type="button"
@@ -122,7 +144,8 @@ const SignUp = () => {
                 !email ||
                 !validateEmail(email) ||
                 !password ||
-                !validatePassword(password)
+                !validatePassword(password) ||
+                !role
               }
               className={`w-[120px] py-2 rounded transition ${isSendingOtp ||
                   !email ||

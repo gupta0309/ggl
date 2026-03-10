@@ -483,7 +483,8 @@ export default function AddProperty() {
       risk_level: data.risk_level,
 
       // Tokenized
-      ...(data.category === "TOKENIZED" && {
+      // ...(data.category === "TOKENIZED" && {
+      ...(data.category === "ONE_TIME_BUY" && {
         network: data.network,
         token_address: data.token_address || null,
         totalSupply: Number(data.totalSupply) || 0,
@@ -630,7 +631,8 @@ export default function AddProperty() {
     savePropertyMutation.mutate(payload);
   };
 
-  const isTokenized = data.category === "TOKENIZED";
+  // const isTokenized = data.category === "TOKENIZED";
+  const isOneTimeBuy = data.category === "ONE_TIME_BUY";
   const isUnderConstruction = data.category === "UNDER_CONSTRUCTION";
   const isReadyMade = data.category === "READY_MADE";
 
@@ -650,7 +652,8 @@ export default function AddProperty() {
               label="Category"
               name="category"
               value={data.category}
-              options={["TOKENIZED", "UNDER_CONSTRUCTION", "READY_MADE"]}
+              // options={["TOKENIZED", "UNDER_CONSTRUCTION", "READY_MADE"]}
+              options={["ONE_TIME_BUY", "UNDER_CONSTRUCTION", "PER_SQFT_INVETMENT"]}
               onChange={onChange}
               required
             />
@@ -742,13 +745,15 @@ export default function AddProperty() {
         </Card>
 
         {/* TOKENIZED */}
-        {isTokenized && (
+        {/* {isTokenized && ( */}
+        {isOneTimeBuy && (
           <>
             <Card title="Property Details">
               <Grid>
                 <Input type="number" label="Bedrooms" name="beds" value={data.beds} onChange={onChange} min="0" required />
                 <Input type="number" label="Bathrooms" name="baths" value={data.baths} onChange={onChange} min="0" required />
-                <Input type="text" label="Area" name="area" value={data.area} onChange={onChange} required />
+                {/* <Input type="text" label="Area" name="area" value={data.area} onChange={onChange} required /> */}
+            
               </Grid>
             </Card>
             <Card title="Blockchain / Token">

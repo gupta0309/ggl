@@ -92,7 +92,7 @@ export default function TermsAndConditions() {
                   Services
                 </h2>
                 <p className="text-[16px] leading-[1.6] text-[#414141]">
-                  Urban RWA provides a Web3-enabled platform designed to support
+                  GGL UNITRA provides a Web3-enabled platform designed to support
                   real-world asset coordination and related functionality. We
                   reserve the right to modify, restrict, suspend, or discontinue
                   any part of the Services at any time without prior notice.
@@ -130,7 +130,7 @@ export default function TermsAndConditions() {
                 <p className="text-[16px] leading-[1.6] text-[#414141]">
                   All content on the Website, including but not limited to logos,
                   software, text, graphics, and trademarks, is the property of
-                  Urban RWA or its licensors and is protected under applicable
+                  GGL UNITRA or its licensors and is protected under applicable
                   intellectual property laws.
                 </p>
               </div>
@@ -140,7 +140,7 @@ export default function TermsAndConditions() {
                   Limitation of Liability
                 </h2>
                 <p className="text-[16px] leading-[1.6] text-[#414141]">
-                  To the maximum extent permitted by law, Urban RWA shall not be
+                  To the maximum extent permitted by law, GGL UNITRA shall not be
                   liable for any direct, indirect, incidental, special, or
                   consequential damages arising from your use of the Website or
                   Services.
@@ -153,7 +153,7 @@ export default function TermsAndConditions() {
                 </h2>
                 <p className="text-[16px] leading-[1.6] text-[#414141]">
                   These Terms & Conditions shall be governed by and construed in
-                  accordance with the laws applicable to Urban RWA’s jurisdiction,
+                  accordance with the laws applicable to GGL UNITRA’s jurisdiction,
                   without regard to conflict of law principles.
                 </p>
               </div>

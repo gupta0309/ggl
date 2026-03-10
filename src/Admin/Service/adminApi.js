@@ -40,6 +40,12 @@ export const adminApi = {
     axiosClient.get(`/admin/history/leadership-income-history?page=${page}&limit=${limit}&startDate=${startDate}&endDate=${endDate}&user_id=${user_id}`),
     getAdminReport: (swapReportType) =>
     axiosClient.get(`/admin/history/swap-report`, { params: { type: swapReportType } }),
+    // get contact form query
+      // Get Contact Form List (with pagination)
+  getContactFormReport: (page, limit, startDate = "", endDate = "") =>
+    axiosClient.get(
+      `/admin/all-property-ContactForm?page=${page}&limit=${limit}&startDate=${startDate}&endDate=${endDate}`
+    ),
 
     //Kyc Report
   getAllKYC: (page, limit, startDate, endDate, user_id) =>

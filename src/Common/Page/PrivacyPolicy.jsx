@@ -22,7 +22,7 @@ export default function PrivacyPolicy() {
               Introduction
             </h2>
             <p className="text-[16px] leading-[1.6] text-[#414141]">
-              Urban RWA values your privacy and is committed to protecting your
+              GGL UNITRA values your privacy and is committed to protecting your
               personal information collected through our website{" "}
               <span className="font-medium">urbanrwa.io</span> and related
               services. This Privacy Policy explains what data we collect, how
@@ -65,7 +65,7 @@ export default function PrivacyPolicy() {
             </h2>
             <p className="text-[16px] leading-[1.6] text-[#414141]">
               We may share your information with affiliates, trusted service
-              providers, or legal authorities when required by law. Urban RWA
+              providers, or legal authorities when required by law. GGL UNITRA
               does not sell personal data to third parties for marketing
               purposes without explicit user consent.
             </p>

@@ -72,7 +72,8 @@ const LoginPage = () => {
 
     setIsLoading(true);
     try {
-      const response = await axios.post(`${appConfig.baseURL}/user/auth/resend-otp`, {
+      // const response = await axios.post(`${appConfig.baseURL}/user/auth/resend-otp`, {
+      const response = await axios.post(`${appConfig.baseURL}/auth/resend-otp`, {
         user_id: formData.user_id,
         purpose: "login",
       });
@@ -104,7 +105,8 @@ const LoginPage = () => {
 
     setIsLoading(true);
     try {
-      const response = await axios.post(`${appConfig.baseURL}/user/auth/login`, {
+      // const response = await axios.post(`${appConfig.baseURL}/user/auth/login`, {
+      const response = await axios.post(`${appConfig.baseURL}/auth/login`, {
         user_id: formData.user_id,
         password: formData.password,
         otp: formData.otp,

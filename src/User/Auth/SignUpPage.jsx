@@ -113,8 +113,12 @@ const SignUpPage = () => {
 
     setIsLoading(true);
     try {
+      // const response = await axios.post(
+      //   `${appConfig.baseURL}/user/auth/signup`,
+      //   data
+      // );
       const response = await axios.post(
-        `${appConfig.baseURL}/user/auth/signup`,
+        `${appConfig.baseURL}/auth/signup`,
         data
       );
       const result = response.data;
