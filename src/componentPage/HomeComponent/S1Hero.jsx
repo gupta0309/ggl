@@ -9,8 +9,9 @@ const S1Hero = () => {
     <section className="hero-container">
       <div className="hero-content">
         {/* Badge */}
-        <div className="hero-badge">REAL ESTATE AB SAB KE LIYE</div>
-
+       <div className="hero-badge">
+  <span className="typing-text">REAL ESTATE AB SAB KE LIYE </span>
+</div>
         {/* Heading */}
         <h1 className="hero-title">
           Transforming Real Estate Into <span className="text-highlight">Future Wealth</span>

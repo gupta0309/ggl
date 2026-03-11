@@ -1,0 +1,7 @@
+[33ma91da3a[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m)[m HEAD@{0}: reset: moving to HEAD~1
+[33md846be5[m[33m ([m[1;31morigin/master[m[33m, [m[1;31morigin/HEAD[m[33m)[m HEAD@{1}: pull origin master --rebase (finish): returning to refs/heads/master
+[33md846be5[m[33m ([m[1;31morigin/master[m[33m, [m[1;31morigin/HEAD[m[33m)[m HEAD@{2}: pull origin master --rebase (pick): commit fix
+[33ma91da3a[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m)[m HEAD@{3}: pull origin master --rebase (start): checkout a91da3abee85d2b4e06afcbf3cfaa3d9155ad132
+[33m6595f89[m HEAD@{4}: commit: commit fix
+[33m018acca[m HEAD@{5}: commit: commit fix
+[33mc77afdf[m HEAD@{6}: clone: from github.com:nanotech2050team/GGL-Ultra-RWA-frontend-v3.git
