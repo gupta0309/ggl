@@ -35,12 +35,12 @@ const GGLRAAuthSignupPortal = ({ switchToLogin }) => {
 
           <div className="gglra-auth-signup-portal-field">
             <label>First Name</label>
-            <input className="gglra-auth-signup-portal-input" />
+            <input className="gglra-auth-signup-portal-input" placeholder="Enter Name" />
           </div>
 
           <div className="gglra-auth-signup-portal-field">
             <label>Last Name</label>
-            <input className="gglra-auth-signup-portal-input" />
+            <input className="gglra-auth-signup-portal-input" placeholder="Enter Lastname"/>
           </div>
 
         </div>
@@ -50,22 +50,30 @@ const GGLRAAuthSignupPortal = ({ switchToLogin }) => {
 
           <div className="gglra-auth-signup-portal-field">
             <label>Email</label>
-            <input className="gglra-auth-signup-portal-input" />
+            <input className="gglra-auth-signup-portal-input" placeholder="Enter email"/>
           </div>
 
           <div className="gglra-auth-signup-portal-field">
             <label>Mobile Number</label>
-            <input className="gglra-auth-signup-portal-input" />
+            <input className="gglra-auth-signup-portal-input" placeholder="Enter Mobile" />
           </div>
 
         </div>
 
         {/* Country */}
-        <div className="gglra-auth-signup-portal-field">
-          <label>Select Country</label>
-          <input className="gglra-auth-signup-portal-input" />
-        </div>
+       <div className="gglra-auth-signup-portal-field">
+  <label>Select Country</label>
 
+  <select className="gglra-auth-signup-portal-input">
+    <option value="">Select Country</option>
+    <option value="india">India</option>
+    <option value="usa">United States</option>
+    <option value="uk">United Kingdom</option>
+    <option value="canada">Canada</option>
+    <option value="australia">Australia</option>
+  </select>
+
+</div>
         {/* Password */}
         <div className="gglra-auth-signup-portal-row">
 
@@ -73,7 +81,7 @@ const GGLRAAuthSignupPortal = ({ switchToLogin }) => {
             <label>Password</label>
             <input
               type="password"
-              className="gglra-auth-signup-portal-input"
+              className="gglra-auth-signup-portal-input" placeholder="Enter Password"
             />
           </div>
 
@@ -81,7 +89,7 @@ const GGLRAAuthSignupPortal = ({ switchToLogin }) => {
             <label>Reset Password</label>
             <input
               type="password"
-              className="gglra-auth-signup-portal-input"
+              className="gglra-auth-signup-portal-input" placeholder="Reset Password"
             />
           </div>
 

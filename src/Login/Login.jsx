@@ -78,9 +78,6 @@ backgroundImage: `linear-gradient(#0F172A66,#0F172A66), url(${bgImage})`
         <div className="gglra-auth-portal-field">
  <div className="gglra-auth-portal-password-row">
             <label>Password</label>
-            <span className="gglra-auth-portal-forgot-link">
-              Forgot Password?
-            </span>
           </div>
 
   <div className="gglra-auth-portal-input-box">
@@ -89,10 +86,13 @@ backgroundImage: `linear-gradient(#0F172A66,#0F172A66), url(${bgImage})`
     <input
       type="email"
       className="gglra-auth-portal-input"
-      placeholder="Enter email"
+      placeholder="Enter Password"
     />
   </div>
 </div>
+            <span className="gglra-auth-portal-forgot-link">
+              Forgot Password?
+            </span>
 
         <button className="gglra-auth-portal-login-btn">
           SIGN IN
