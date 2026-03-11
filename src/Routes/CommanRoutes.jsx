@@ -3,8 +3,8 @@ import HomePage from "../Pages/Homepage";
 import PrivacyPolicy from "../Common/Page/PrivacyPolicy";
 import TermsAndConditions from "../Common/Page/TermsAndConditions";
 import Contactus from "../Common/Page/ContactUs"
-import Login from "../Login/Login";
-import SignUp from "../Login/Signup";
+import Login from "../User/Auth/LoginPage";
+import SignUp from "../User/Auth/SignUpPage";
 // import Disclaimer from "../Common/Pages/Disclaimer";
 
 

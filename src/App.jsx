@@ -30,11 +30,11 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import CommanRoutes from "./Routes/CommanRoutes.jsx";
 import AdminRoutes from "./Routes/AdminRoutes.jsx";
 import UserRoutes from "./Routes/UserRoutes.jsx";
-import Login from "./Login/Login.jsx";
-import Signup from "./Login/Signup.jsx";
+// import Login from "./Login/Login.jsx";
+// import Signup from "./Login/Signup.jsx";
 
 // import Header from "./componentPage/Directives/Header.jsx";
-import Homepage from "./Pages/Homepage.jsx";
+// import Homepage from "./Pages/Homepage.jsx";
 // import Footer from "./componentPage/Directives/Footer.jsx";
 
 function App() {

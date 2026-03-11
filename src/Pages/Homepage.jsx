@@ -10,8 +10,10 @@ import S7RegulationSection from "../componentPage/HomeComponent/S7RegulationSect
 import S1Secondsection from "../componentPage/HomeComponent/S1Secondsection.jsx";
 import Header from "../componentPage/Directives/Header.jsx"
 import Footer from "../componentPage/Directives/Footer.jsx"
-import Login from "../Login/Login.jsx"
+// import Login from "../Login/Login.jsx"
 // Directive Components
+
+// akshay
 
 function HomePage() {
   const location = useLocation();
