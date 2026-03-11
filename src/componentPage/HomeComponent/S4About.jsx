@@ -3,6 +3,7 @@ import { motion } from 'framer-motion';
 import '../../StylesPage/S4About.css';
 import icon from "../../assetsPage/assets/S4About/Icon.png"
 import about from "../../assetsPage/assets/S3WhyChoose/main.jpg"
+import video from "../../assetsPage/assets/S4About/video.mp4"
 const stats = [
   // { label: 'Registered users', value: '2 K+', color: 'green' },
   // { label: 'Total Property Value Listed', value: 'USD 15B+', color: 'dark' },
@@ -79,11 +80,21 @@ const S4About = () => {
             whileHover={{ y: -5 }}
             transition={{ type: "spring", stiffness: 300 }}
           >
-            <img 
-              src={about}
-              alt="Real Estate" 
-              className="re-platform__hero-img"
-            />
+           <div className="re-platform__video-wrapper">
+  <video
+    className="re-platform__hero-video"
+    src={video}
+    autoPlay
+    muted
+    loop
+    playsInline
+  />
+
+  {/* Progress Bar */}
+  <div className="re-platform__video-progress">
+    <div className="re-platform__video-progress-fill"></div>
+  </div>
+</div>
             
             {/* Animated Floating Badge */}
             <motion.div 

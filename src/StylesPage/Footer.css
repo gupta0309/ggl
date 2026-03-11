@@ -15,7 +15,7 @@
   background: var(--nova-primary);
   max-width: 80%;
   /* max-width: 1000px; */
-  height: 400px;
+  height: 450px;
   margin: 60px auto;
   border-radius: 40px;
   display: flex;
@@ -47,7 +47,7 @@
 .nova-phone-container {
   position: relative;
   transform-style: preserve-3d;
-  top: -15%;
+  top: -10%;
 }
 
 .nova-phone-img {

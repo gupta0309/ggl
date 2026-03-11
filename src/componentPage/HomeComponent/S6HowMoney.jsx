@@ -7,38 +7,36 @@ const slideData = [
     id: 1,
     image: leftimg,
     titleparts: [
-      { text: "EARN ", className: "s6hm-green-text" },
-      { text: "CONSISTENT PASSIVE INCOME" }
+      { text: "OWN ", className: "s6hm-green-text" },
+      { text: " a fraction. Earn like a landlord." }
     ],
     description:
-      "Unlock the power of structured real estate investments designed to generate long-term wealth and steady returns.",
-    stat1Value: "INR 75M+",
-    stat1Label: "Total Rental Income Distributed",
+      "No management. All returns.",
+    stat1Value: "10 %", className: "s6hm-green-text",
+    stat1Label: "EARLY BONUS UNITS",
     stateparts: [
-      { stat2Value: "6.5" },
+      { stat2Value: "8" },
       { stat2Value: "%", className: "s6hm-green-text" },
-      { stat2Value: " – 18" },
-      { stat2Value: "%", className: "s6hm-green-text" }
-    ],
-    stat2Label: "Average Annual Target ROI"
+       ],
+    stat2Label: "3-YEAR LOYALTY REWARD"
   },
-  {
-    id: 2,
-    image: leftimg,
-    titleparts: [
-      { text: "GROW ", className: "s6hm-green-text" },
-      { text: "YOUR FINANCIAL FUTURE" }
-    ],
-    description:
-      "Our AI-driven platform helps you identify the best properties with the highest growth potential in the market.",
-    stat1Value: "12K+",
-    stat1Label: "Active Investors",
-    stateparts: [
-      { stat2Value: "24" },
-      { stat2Value: "/7", className: "s6hm-green-text" }
-    ],
-    stat2Label: "Support & Monitoring"
-  }
+  // {
+  //   id: 2,
+  //   image: leftimg,
+  //   titleparts: [
+  //     { text: "OWN ", className: "s6hm-green-text" },
+  //     { text: "OWN a fraction. Earn like a landlord." }
+  //   ],
+  //   description:
+  //     "No management. All returns.",
+  //   stat1Value: "12K+",
+  //   stat1Label: "Active Investors",
+  //   stateparts: [
+  //     { stat2Value: "24" },
+  //     { stat2Value: "/7", className: "s6hm-green-text" }
+  //   ],
+  //   stat2Label: "Support & Monitoring"
+  // }
 ];
 
 const S6HowMoney = () => {
