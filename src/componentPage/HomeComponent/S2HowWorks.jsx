@@ -6,25 +6,25 @@ import sell from "../../assetsPage/assets/S2HowWorks/earn.png"
 const DATA = [
   {
     id: "browse",
-    tag: "BROWSE",
-    heading: "UNLOCK PRIME REAL ESTATE OPPORTUNITIES ACROSS GLOBAL MARKETS.",
+    tag: "Choose Your Asset",
+    heading: "Browse a curated portfolio of premium real estate opportunities.",
     description:
-     "Discover curated real estate investment opportunities across prime locations. Filter by city, budget, and expected ROI.",
+     "Each listing provides complete property details, projected rental yield, valuation certificates, and SPV documentation to help you make informed investment decisions.",
     img: browse,
   },
   {
     id: "invest",
-    tag: "INVEST",
-    heading: "Own a portion of high-value properties starting at affordable entry points.",
+    tag: "Invest Your Fraction",
+    heading: "Earn monthly income and track your portfolio growth.",
     description:
-      "Invest in your preferred real estate opportunities from anywhere in the world — we’ll handle the rest with expertise and care",
+      "Select your investment amount, complete digital KYC, and receive your legally documented fractional units. Your name. Your ownership. Transparent, SEBI-aligned, and professionally managed by GGL.",
     img: invest,
   },
   {
     id: "manage",
-    tag: "SELL & EARN",
-    heading: "Sell smart. Earn consistently. Grow through premium real estate opportunities",
-    description: "View real-time value updates and performance indicators.",
+    tag: "Earn & Grow",
+    heading: "Earn monthly income and track your portfolio growth.",
+    description: "Receive monthly rental income to your account. Monitor via the real-time dashboard. Trade on SMEIIT TradeX, participate in community governance, and earn loyalty rewards as your portfolio compounds.",
     img: sell,
   },
 ];

@@ -204,21 +204,249 @@
 .nova-legal-links { display: flex; align-items: center; gap: 15px; color: #000; font-size: 16px;}
 .nova-divider { width: 1px; height: 15px; background: #ddd; }
 
-/* Responsiveness */
-@media (max-width: 1100px) {
-  .nova-app-card { flex-direction: column; padding: 50px 30px; text-align: center; }
-  .nova-hero-title { font-size: 2.5rem; }
-  .nova-market-links { justify-content: center; }
-  .nova-footer-top { grid-template-columns: 1fr; }
-  .nova-link-grid { grid-template-columns: repeat(2, 1fr); }
-  .nova-phone-img { width: 260px; margin-top: 40px; }
-  .nova-tag{
-    font-size: 16px;
-    text-align: left;
-  }
-  .nova-col-title{
-    font-size: 18px;
-  }
-  .nova-hero-title{font-size: 20px; font-weight: 200; text-align: left; line-height: 100%;}
-  .nova-hero-subtitle{text-align: left;}
+/* Responsiveness *//* ===================================
+   FULL RESPONSIVE SYSTEM
+=================================== */
+
+
+/* -------- Large Laptop (1400px ↓) -------- */
+@media (max-width:1400px){
+
+.nova-app-card{
+max-width:90%;
+padding:40px 50px;
+}
+
+.nova-hero-title{
+font-size:42px;
+line-height:50px;
+}
+
+}
+
+
+/* -------- Laptop (1200px ↓) -------- */
+@media (max-width:1200px){
+
+.nova-app-card{
+flex-direction:column;
+height:auto;
+text-align:center;
+padding:50px 40px;
+}
+
+.nova-content-side{
+width:100%;
+}
+
+.nova-visual-side{
+margin-top:40px;
+}
+
+.nova-phone-container{
+top:0;
+}
+
+.nova-market-links{
+justify-content:center;
+}
+
+.nova-footer-top{
+grid-template-columns:1fr;
+gap:50px;
+padding-bottom: 10px;
+}
+
+.nova-link-grid{
+grid-template-columns:repeat(2,1fr);
+}
+
+}
+
+
+/* -------- Tablet (992px ↓) -------- */
+@media (max-width:992px){
+
+.nova-wrapper{
+padding-top:10px;
+}
+
+.nova-app-card{
+max-width:95%;
+border-radius:30px;
+padding:40px 30px;
+}
+
+.nova-tag{
+font-size:24px;
+text-align:center;
+}
+
+.nova-hero-title{
+font-size:32px;
+line-height:40px;
+}
+
+.nova-hero-subtitle{
+font-size:15px;
+}
+
+.nova-phone-img{
+width:260px;
+}
+
+.nova-floating-popup{
+right:-20px;
+top:55%;
+width:200px;
+}
+
+.nova-floating-shield{
+left:-20px;
+bottom:60px;
+}
+
+}
+
+
+/* -------- Large Mobile (768px ↓) -------- */
+@media (max-width:768px){
+
+.nova-app-card{
+padding:35px 25px;
+border-radius:24px;
+}
+
+.nova-tag{
+font-size:18px;
+text-align:center;
+}
+
+.nova-hero-title{
+font-size:26px;
+line-height:34px;
+}
+
+.nova-hero-subtitle{
+font-size:14px;
+}
+
+.nova-market-links{
+flex-direction:column;
+gap:15px;
+align-items:center;
+}
+
+.nova-store-img{
+height:42px;
+}
+
+.nova-phone-img{
+width:220px;
+}
+
+.nova-floating-popup{
+display:none;
+}
+
+.nova-floating-shield{
+display:none;
+}
+
+.nova-footer{
+padding:60px 5% 30px;
+}
+
+.nova-link-grid{
+grid-template-columns:repeat(2,1fr);
+gap:25px;
+}
+
+.nova-footer-bottom{
+flex-direction:column;
+gap:15px;
+text-align:center;
+}
+.nova-copyright{
+  font-size: 12px;
+  text-align: left;
+}
+
+}
+
+
+/* -------- Small Mobile (480px ↓) -------- */
+@media (max-width:480px){
+
+.nova-app-card{
+padding:30px 20px;
+border-radius:20px;
+}
+
+.nova-tag{
+font-size:16px;
+}
+
+.nova-hero-title{
+font-size:22px;
+line-height:30px;
+}
+
+.nova-hero-subtitle{
+font-size:13px;
+}
+
+.nova-phone-img{
+width:180px;
+}
+
+.nova-link-grid{
+grid-template-columns:1fr;
+}
+
+.nova-brand-desc{
+font-size:14px;
+max-width:100%;
+}
+
+.nova-social-row{
+gap:18px;
+justify-content:center;
+}
+
+.nova-footer-bottom{
+font-size:13px;
+align-items: flex-start;
+gap: 10px;
+}
+.nova-footer-bottom::after{
+  display: none;
+}
+.nova-legal-links{
+font-size:12px;
+text-align: left;
+}
+
+}
+
+
+/* -------- Extra Small Mobile (360px ↓) -------- */
+@media (max-width:360px){
+
+.nova-hero-title{
+font-size:20px;
+}
+
+.nova-tag{
+font-size:14px;
+}
+
+.nova-phone-img{
+width:160px;
+}
+
+.nova-store-img{
+height:38px;
+}
+
 }

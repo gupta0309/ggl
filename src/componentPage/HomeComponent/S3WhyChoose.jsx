@@ -1,6 +1,6 @@
 import React from 'react';
 import '../../StylesPage/S3WhyChoose.css';
-import right_img from '../../assetsPage/assets/S3WhyChoose/right_img.png';
+import right_img from '../../assetsPage/assets/S3WhyChoose/left__img.png';
 import one from '../../assetsPage/assets/S3WhyChoose/first.png';
 import two from '../../assetsPage/assets/S3WhyChoose/two.png';
 import three from '../../assetsPage/assets/S3WhyChoose/three.png';
@@ -12,14 +12,14 @@ import avtarfour from "../../assetsPage/assets/S3WhyChoose/avtarfour.png"
 const CARD_DATA = [
   {
     id: 1,
-    title: 'PREMIUM LOCATIONS',
-    description: 'Carefully selected residential and commercial properties in high-growth areas.',
+    title: 'Mission',
+    description: 'Leverage Gangotri Global’s 25 years of expertise to deliver a transparent, SEBI-compliant platform generating passive income for investors.',
     icon: one 
   },
   {
     id: 2,
-    title: 'TRANSPARENT RETURNS',
-    description: 'Clear ROI projections with detailed property-level analytics.',
+    title: 'Vision',
+    description: 'To become India’s most trusted real estate investment platform, making premium income-generating assets accessible to every investor.',
     icon: two
   },
   {

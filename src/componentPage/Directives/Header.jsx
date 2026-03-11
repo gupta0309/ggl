@@ -97,14 +97,14 @@ const Navbar = () => {
           </HashLink>
         </li>
         <li className="btn-signin-mobile">
-          <HashLink smooth to="#">
+          <Link to="/signin">
             Sign In
-          </HashLink>
+          </Link>
         </li>
         <li className="btn-signup-mobile">
-          <HashLink smooth to="">
+          <Link to="/signup">
             Sign Up
-          </HashLink>
+          </Link>
         </li>
       </ul>
 
