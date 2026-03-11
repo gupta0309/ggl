@@ -182,6 +182,9 @@ margin: 0px;
 gap:15px;
 flex-wrap: wrap;
 }
+.gglra-auth-signup-portal-card{
+    margin-top: 40px;
+}
 
 }
 
@@ -223,5 +226,6 @@ gap:6px;
 @media(max-width:450px){
 .gglra-auth-signup-portal-card{
 margin:20px;
+margin-top: 40px;
 }
 }

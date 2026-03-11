@@ -9,10 +9,11 @@ const stats = [
   // { label: 'Active Cities', value: '25+', color: 'green' },
   // { label: 'Fractions Allocated', value: 'USD 200M+', color: 'green' },
   
-  { label: 'Registered users', left: '2', middle: 'K', right: '+' },
-  { label: 'Total Property Value Listed', middle: 'INR 15', right: 'B+' },
-  { label: 'Active Cities', left: '25', right: '+' },
-  { label: 'Fractions Allocated', middle: 'INR 200', right: 'M+' },
+  { label: '  Year Established', left: '2014', },
+  { label: '9001 : 2008 Certified', left: 'ISO', },
+  { label: 'Landmark Projects', left: '10+' },
+  { label: 'Years of Excellence', left: '25+', },
+  {label:'Markets-INDIA & DUBAI',left:'2'},
 
 ];
 
@@ -61,10 +62,7 @@ const S4About = () => {
         >
           <h3 className="re-platform__sub-heading">Finding Great Properties for Smart Investors</h3>
           <p className="re-platform__description">
-            We specialize in building a secure, digital-first investment platform 
-            that empowers individuals to access premium real estate opportunities — 
-            without the traditional complexities of full property ownership.
-          </p>
+           Over 14 years, GGL has grown from a Lucknow-based developer into one of Uttar Pradesh's most recognised and trusted real estate brands, with a portfolio spanning residential townships, commercial complexes, and hospitality developments. </p>
           <motion.button 
             whileHover={{ scale: 1.05, backgroundColor: '#3bbd6d' }}
             whileTap={{ scale: 0.95 }}

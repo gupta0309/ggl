@@ -14,7 +14,7 @@ import location from "../../assetsPage/assets/S5Portfolio/location.png"
 
 const propertyData = [
   {
-    id: "2048-PBT",
+    id: "Residential Tower",
     category: "Properties",
     mainHeading: "INVEST IN PROPERTIES IN PRIME AREAS",
     description: "Own fractional shares of high-demand properties located in rapidly growing urban markets.",
@@ -26,7 +26,7 @@ const propertyData = [
     img: cardone
   },
   {
-    id: "3055-LXT",
+    id: " Raw Houses",
     category: "Funds",
     mainHeading: "INVEST IN PRIVATE SINGLE-ASSET REAL ESTATE FUNDS",
     description: "Own fractional shares of high-demand properties located in rapidly growing urban markets.",
@@ -46,7 +46,7 @@ const S5Portfolio = () => {
       {/* Fixed Global Title */}
       <div className="global-title">
         <span className="top-badge">Leading Digital Real Estate Platform</span>
-        <h1>BUILD A <span className="green">GLOBAL</span> AND DIVERSIFIED <br></br>REAL ESTATE PORTFOLIO</h1>
+        <h1>Build a <span className="green">global</span> and diversified <br></br>real estate portfolio</h1>
       </div>
 
       <div className="main-stack-container">
@@ -93,16 +93,16 @@ const S5Portfolio = () => {
                   <div className="img-tags">
 
   {/* TOP ROW */}
-  <div className="top-icons">
+  {/* <div className="top-icons">
     <div className="back-btn">←</div>
     <div className="right-icons">
       <div className="circle"><img src={share} /></div>
       <div className="circle"><img src={like} /></div>
     </div>
-  </div>
+  </div> */}
 
   {/* BOTTOM ROW */}
-  <div className="bottom-row">
+  {/* <div className="bottom-row">
 
     <div className="bottom-text">
       <div className="exclusive-tag"><i class="fa-solid fa-circle"></i>  EXCLUSIVE LISTING</div>
@@ -115,7 +115,7 @@ const S5Portfolio = () => {
       <strong>INR {data.price}</strong>
     </div>
 
-  </div>
+  </div> */}
 
 </div>
                 </div>
@@ -123,8 +123,8 @@ const S5Portfolio = () => {
                 <div className="info-side">
                    <div className="info-top">
                       <div>
-                        <h4>Property ID: {data.id}</h4>
-                        <p>San Jose, CA 95119</p>
+                        <h4> {data.id}</h4>
+                        <p>  <i className="fa-solid fa-location-dot"></i>  Banglore India</p>
                       </div>
                       {/* <button className="bm">🔖</button> */}
                    </div>

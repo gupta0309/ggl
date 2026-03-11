@@ -154,7 +154,7 @@
   padding: 18px 20px;
   border-radius: 30px;
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(5, 1fr);
   align-items: center;
   box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.463);}
 /* .re-platform__stat-box {
@@ -216,7 +216,7 @@
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   display: inline-block; */
-  color: #6DCB93;
+  color: #317856;
 }
 
 

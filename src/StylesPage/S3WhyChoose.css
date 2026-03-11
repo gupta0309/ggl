@@ -189,7 +189,7 @@ transform: translateY(55%);
 
 .card-icon-wrapper {
   font-size: 45px;
-  margin-bottom: 20px;
+  margin-bottom: 10px;
   margin-top: 20px;
   filter: drop-shadow(0 5px 10px rgba(0, 211, 131, 0.2));
 }
@@ -198,7 +198,7 @@ transform: translateY(55%);
   font-size: 12px;
   font-weight: 400;
   font-family: "Droxen", sans-serif;
-  margin-bottom: 12px;
+  margin-bottom: 8px;
   letter-spacing: 0.5px;
   color: #111;
 }
