@@ -589,7 +589,7 @@ import bgImage from "../../assets/assetsPage/Login/villa.jpg";
 import logo from "../../assets/assetsPage/logoblack.png";
 import "../../StylesPage/Signupui.css"
 import opp from "../../assets/assetsPage/Login/opp.jpg"
-import location from "../../assets/assetsPage/locationicon.png"
+import location from "../../assets/assetsPage/locationIcon.png"
 import { Link } from "react-router-dom";
 
 const GGLRAAuthSignupPortal = ({ switchToLogin }) => {

@@ -348,7 +348,7 @@ import fb from "../../assets/assetsPage/Login/fb.png"
 import opp from "../../assets/assetsPage/Login/opp.jpg"
 import email from "../../assets/assetsPage/Login/gmail.png"
 import password from "../../assets/assetsPage/Login/password.png"
-import location from "../../assets/assetsPage/locationicon.png"
+import location from "../../assets/assetsPage/locationIcon.png"
 import {Link} from "react-router-dom"
 
 const GGLRAAuthPortalLogin = () => {
